@@ -223,6 +223,20 @@ Several other items sit outside Sibuna's current scope and need their own entrie
 
 Within those boundaries, moving exposed network paths to ``X25519MLKEM768`` today removes the largest retroactive decryption risk most teams face, buys practical time for legacy applications and hardware refresh cycles, and avoids rewriting the services behind the proxy. For step-by-step loopback test files, regional timelines and complete Jlavi reference options, continue with the `post-quantum migration guide <../book/post-quantum-transport.html>`_, the `Jlavi configuration guide <../book/jlavi.html>`_ and the `operations guide <../book/operations.html>`_.
 
+References
+----------
+
+1. National Security Agency (NSA). *NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems*, press release announcing *Immediate Actions to Push Toward Post-Quantum* with CISA and ONCD, 2 December 2026. `NSA Press Release <https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/>`_
+2. National Security Agency (NSA). *Post-Quantum Cryptography Resource Hub* (CNSA 2.0 guidance, CNSS Policy 15 milestones and cryptographic agility resources). `NSA PQC Resource Hub <https://www.nsa.gov/Cybersecurity/Post-Quantum-Cryptography-Resource-Hub/>`_
+3. National Security Agency (NSA). *Announcing the Commercial National Security Algorithm Suite 2.0 (CNSA 2.0)*, Cybersecurity Advisory, September 2022. `CNSA 2.0 Advisory PDF <https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF>`_
+4. Kwiatkowski, K., Kampanakis, P., Westerbaan, B. E. and Stebila, D. *Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3*, IETF `RFC 10024 <https://www.rfc-editor.org/rfc/rfc10024.html>`_, August 2026 (defines ``X25519MLKEM768``, code point ``0x11EC``).
+5. National Institute of Standards and Technology (NIST). *Module-Lattice-Based Key-Encapsulation Mechanism Standard*, `NIST FIPS 203 <https://csrc.nist.gov/pubs/fips/203/final>`_, August 2024.
+6. Gable, A. *ACME Renewal Information (ARI) Extension*, IETF `RFC 9773 <https://www.rfc-editor.org/rfc/rfc9773.html>`_, June 2025.
+7. Vikrant Rathore. *Post-Quantum Key Exchange*, Sibuna Improvement Design `SID 0035 </sibuna/sid/records/0035-post-quantum-key-exchange.html>`_, 26 November 2026 (``sibuna-tls`` hybrid ``X25519MLKEM768`` design, AMD Ryzen 9 5950X benchmarks and open questions).
+8. Sibuna Contributors. *Mathematical Foundations of Sibuna: Sequential Work, Symmetric Authentication, Bounded State, and Linear-Time Inspection*, Sibuna Improvement Design `SID 0006 </sibuna/sid/records/0006-mathematical-foundations.html>`_, updated 15 October 2026 (keyed BLAKE3 authentication and post-quantum proof of sequential work).
+9. Vikrant Rathore. *If RSA breaks, what happens to an older device?*, `Sibuna Writings <legacy-devices-and-rsa.html>`_, 26 November 2026.
+10. Sibuna Documentation. `Post-Quantum Migration Guide <../book/post-quantum-transport.html>`_, `Jlavi Configuration Guide <../book/jlavi.html>`_ and `Operations Guide <../book/operations.html>`_.
+
 .. _CNSA 2.0: https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF
 .. _RFC 10024: https://www.rfc-editor.org/rfc/rfc10024.html
 .. _NIST FIPS 203: https://csrc.nist.gov/pubs/fips/203/final

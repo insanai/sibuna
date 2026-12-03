@@ -616,3 +616,36 @@ msgstr "Hay varios elementos adicionales fuera del alcance actual de Sibuna que 
 #: ../../articles/immediate-post-quantum-transition.rst:224
 msgid "Within those boundaries, moving exposed network paths to ``X25519MLKEM768`` today removes the largest retroactive decryption risk most teams face, buys practical time for legacy applications and hardware refresh cycles, and avoids rewriting the services behind the proxy. For step-by-step loopback test files, regional timelines and complete Jlavi reference options, continue with the `post-quantum migration guide <../book/post-quantum-transport.html>`_, the `Jlavi configuration guide <../book/jlavi.html>`_ and the `operations guide <../book/operations.html>`_."
 msgstr "Dentro de esos límites, migrar hoy las rutas de red expuestas a ``X25519MLKEM768`` elimina el mayor riesgo de descifrado retroactivo al que se enfrentan la mayoría de los equipos, gana tiempo práctico para las aplicaciones heredadas y los ciclos de renovación de hardware, y evita reescribir los servicios detrás del proxy. Para consultar archivos de prueba en loopback paso a paso, cronogramas regionales y la referencia completa de opciones Jlavi, continúa con la `guía de migración poscuántica <../book/post-quantum-transport.html>`_, la `guía de configuración de Jlavi <../book/jlavi.html>`_ y la `guía de operaciones <../book/operations.html>`_."
+
+msgid "References"
+msgstr "Referencias"
+
+msgid "National Security Agency (NSA). *NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems*, press release announcing *Immediate Actions to Push Toward Post-Quantum* with CISA and ONCD, 2 December 2026. `NSA Press Release <https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/>`_"
+msgstr "National Security Agency (NSA). *NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems*, comunicado de prensa que anuncia *Immediate Actions to Push Toward Post-Quantum* junto con CISA y la ONCD, 2 de diciembre de 2026. `Comunicado de prensa de la NSA <https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/>`_"
+
+msgid "National Security Agency (NSA). *Post-Quantum Cryptography Resource Hub* (CNSA 2.0 guidance, CNSS Policy 15 milestones and cryptographic agility resources). `NSA PQC Resource Hub <https://www.nsa.gov/Cybersecurity/Post-Quantum-Cryptography-Resource-Hub/>`_"
+msgstr "National Security Agency (NSA). *Post-Quantum Cryptography Resource Hub* (guías de CNSA 2.0, hitos de CNSS Policy 15 y recursos sobre agilidad criptográfica). `NSA PQC Resource Hub <https://www.nsa.gov/Cybersecurity/Post-Quantum-Cryptography-Resource-Hub/>`_"
+
+msgid "National Security Agency (NSA). *Announcing the Commercial National Security Algorithm Suite 2.0 (CNSA 2.0)*, Cybersecurity Advisory, September 2022. `CNSA 2.0 Advisory PDF <https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF>`_"
+msgstr "National Security Agency (NSA). *Announcing the Commercial National Security Algorithm Suite 2.0 (CNSA 2.0)*, aviso de ciberseguridad, septiembre de 2022. `Aviso de CNSA 2.0 (PDF) <https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF>`_"
+
+msgid "Kwiatkowski, K., Kampanakis, P., Westerbaan, B. E. and Stebila, D. *Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3*, IETF `RFC 10024 <https://www.rfc-editor.org/rfc/rfc10024.html>`_, August 2026 (defines ``X25519MLKEM768``, code point ``0x11EC``)."
+msgstr "Kwiatkowski, K., Kampanakis, P., Westerbaan, B. E. y Stebila, D. *Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3*, IETF `RFC 10024 <https://www.rfc-editor.org/rfc/rfc10024.html>`_, agosto de 2026 (define ``X25519MLKEM768``, código ``0x11EC``)."
+
+msgid "National Institute of Standards and Technology (NIST). *Module-Lattice-Based Key-Encapsulation Mechanism Standard*, `NIST FIPS 203 <https://csrc.nist.gov/pubs/fips/203/final>`_, August 2024."
+msgstr "National Institute of Standards and Technology (NIST). *Module-Lattice-Based Key-Encapsulation Mechanism Standard*, `NIST FIPS 203 <https://csrc.nist.gov/pubs/fips/203/final>`_, agosto de 2024."
+
+msgid "Gable, A. *ACME Renewal Information (ARI) Extension*, IETF `RFC 9773 <https://www.rfc-editor.org/rfc/rfc9773.html>`_, June 2025."
+msgstr "Gable, A. *ACME Renewal Information (ARI) Extension*, IETF `RFC 9773 <https://www.rfc-editor.org/rfc/rfc9773.html>`_, junio de 2025."
+
+msgid "Vikrant Rathore. *Post-Quantum Key Exchange*, Sibuna Improvement Design `SID 0035 </sibuna/sid/records/0035-post-quantum-key-exchange.html>`_, 26 November 2026 (``sibuna-tls`` hybrid ``X25519MLKEM768`` design, AMD Ryzen 9 5950X benchmarks and open questions)."
+msgstr "Vikrant Rathore. *Post-Quantum Key Exchange*, Sibuna Improvement Design `SID 0035 </sibuna/sid/records/0035-post-quantum-key-exchange.html>`_, 26 de noviembre de 2026 (diseño híbrido ``X25519MLKEM768`` en ``sibuna-tls``, mediciones en AMD Ryzen 9 5950X y cuestiones abiertas)."
+
+msgid "Sibuna Contributors. *Mathematical Foundations of Sibuna: Sequential Work, Symmetric Authentication, Bounded State, and Linear-Time Inspection*, Sibuna Improvement Design `SID 0006 </sibuna/sid/records/0006-mathematical-foundations.html>`_, updated 15 October 2026 (keyed BLAKE3 authentication and post-quantum proof of sequential work)."
+msgstr "Sibuna Contributors. *Mathematical Foundations of Sibuna: Sequential Work, Symmetric Authentication, Bounded State, and Linear-Time Inspection*, Sibuna Improvement Design `SID 0006 </sibuna/sid/records/0006-mathematical-foundations.html>`_, actualizado el 15 de octubre de 2026 (autenticación con BLAKE3 con clave y prueba de trabajo secuencial poscuántica)."
+
+msgid "Vikrant Rathore. *If RSA breaks, what happens to an older device?*, `Sibuna Writings <legacy-devices-and-rsa.html>`_, 26 November 2026."
+msgstr "Vikrant Rathore. *Si se rompe RSA, ¿qué ocurre con un dispositivo antiguo?*, `Artículos de Sibuna <legacy-devices-and-rsa.html>`_, 26 de noviembre de 2026."
+
+msgid "Sibuna Documentation. `Post-Quantum Migration Guide <../book/post-quantum-transport.html>`_, `Jlavi Configuration Guide <../book/jlavi.html>`_ and `Operations Guide <../book/operations.html>`_."
+msgstr "Documentación de Sibuna. `guía de migración poscuántica <../book/post-quantum-transport.html>`_, `guía de configuración de Jlavi <../book/jlavi.html>`_ y `guía de operaciones <../book/operations.html>`_."
