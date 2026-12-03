@@ -8,7 +8,6 @@ gettext_additional_targets = ["image", "literal-block"]
 exclude_patterns = ["_build", "locales/**"]
 html_use_index = false
 html_copy_source = false
-html_math_renderer = "mathml"
 
 [[site.collections]]
 output = "articles"

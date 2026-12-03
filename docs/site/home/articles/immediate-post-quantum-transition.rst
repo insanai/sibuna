@@ -48,11 +48,11 @@ During an urgent rollout, the main operational concern is usually breaking older
 
 Inside Sibuna itself, the admission tokens were already built on symmetric primitives rather than classical public-key exchange. Shield's session cookies and the gate's challenge records are authenticated with keyed BLAKE3, where Grover's algorithm offers at most a quadratic speedup, and the browser proof of sequential work relies on hash chains whose security holds in the quantum random oracle model. Adding hybrid key exchange closes the transport gap so cookies, headers and payloads stay confidential on the wire as well.
 
+Teams often hold off on enabling post-quantum key exchange because of CPU overhead concerns. In Sibuna's pure-Rust ``ml-kem`` integration (`SID 0035 </sibuna/sid/records/0035-post-quantum-key-exchange.html>`_), measured on one thread of an AMD Ryzen 9 5950X with an ECDSA P-256 certificate, the server spends :math:`118\,\mu\mathrm{s}` per hybrid exchange compared to :math:`47\,\mu\mathrm{s}` for X25519 alone. That adds roughly :math:`71\,\mu\mathrm{s}` once per new TLS session, amortized across all HTTP/2 streams or HTTP/3 requests on that connection. On a wide-area link where round-trip latency is measured in tens of milliseconds, that extra server work is negligible.
+
 .. typst-diagram:: art/pq-handshake-cost.typ
    :alt: Wire share size table and measured latency bars comparing X25519 and X25519MLKEM768 on one AMD Ryzen 9 5950X core from SID 0035.
    :caption: RFC 10024 wire sizes and measured handshake cost from SID 0035 on a single AMD Ryzen 9 5950X core.
-
-Teams often hold off on enabling post-quantum key exchange because of CPU overhead concerns. In Sibuna's pure-Rust ``ml-kem`` integration (`SID 0035 </sibuna/sid/records/0035-post-quantum-key-exchange.html>`_), measured on one thread of an AMD Ryzen 9 5950X with an ECDSA P-256 certificate, the server spends :math:`118\,\mu\mathrm{s}` per hybrid exchange compared to :math:`47\,\mu\mathrm{s}` for X25519 alone. That adds roughly :math:`71\,\mu\mathrm{s}` once per new TLS session, amortized across all HTTP/2 streams or HTTP/3 requests on that connection. On a wide-area link where round-trip latency is measured in tens of milliseconds, that extra server work is negligible.
 
 Four deployments you can run today
 ----------------------------------
